@@ -19,7 +19,7 @@ Basé en Afrique, je travaille avec des clients du monde entier pour bâtir des 
 
 ### Backend
 -  **Golang** : Développement de services backend performants et sécurisés.  
--  **Python** : Création d'applications web scalables avec **FastApi**,**Flask** et **Django**.  
+-  **Python** : Création d'applications web scalables avec **FastApi**, **Flask** et **Django**.  
 
 ### Frontend
 - **Next.js** : Développement d'interfaces utilisateur modernes et réactives.  
@@ -29,7 +29,7 @@ Basé en Afrique, je travaille avec des clients du monde entier pour bâtir des 
 
 
 
-## 🛠️ **Services Proposés**
+## **Services Proposés**
 
 - **Développement Backend** : API performantes, sécurisées et scalables.  
 - **Développement Frontend** : Interfaces utilisateur modernes et intuitives.  
