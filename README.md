@@ -19,7 +19,7 @@ Basé en Afrique, je travaille avec des clients du monde entier pour bâtir des 
 
 ### Backend
 -  **Golang** : Développement de services backend performants et sécurisés.  
--  **Python** : Création d'applications web scalables avec **Flask** et **Django**.  
+-  **Python** : Création d'applications web scalables avec **FastApi**,**Flask** et **Django**.  
 
 ### Frontend
 - **Next.js** : Développement d'interfaces utilisateur modernes et réactives.  
@@ -48,11 +48,11 @@ Basé en Afrique, je travaille avec des clients du monde entier pour bâtir des 
 
 ## **Contactez-moi**
 
-- ** Email** : [kassaluc9770@gmail.com](mailto:kassaluc9770@gmail.com)  
-- ** LinkedIn** : [Kassa Malipita Luc](https://www.linkedin.com/in/luc-kassa-3b6399285/)  
-- ** X** : [@KassaML](https://x.com/home)  
+- **Email** : [kassaluc9770@gmail.com](mailto:kassaluc9770@gmail.com)  
+- **LinkedIn** : [Kassa Malipita Luc](https://www.linkedin.com/in/luc-kassa-3b6399285/)  
+- **X** : [@KassaML](https://x.com/home)  
 
 ---
 
 Merci de visiter mon profil GitHub !  
-Je suis ouvert à des collaborations et des opportunités passionnantes. N'hésitez pas à explorer mes projets ou à me contacter. 🚀
+Je suis ouvert à des collaborations et des opportunités passionnantes. N'hésitez pas à explorer mes projets ou à me contacter.
